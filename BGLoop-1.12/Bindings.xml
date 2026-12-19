@@ -1,5 +1,0 @@
-<Bindings>
-	<Binding name="BGLOOP_ACTION" header="BGLOOP">
-		BGLoop_DoAction();
-	</Binding>
-</Bindings>

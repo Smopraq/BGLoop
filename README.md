@@ -4,12 +4,13 @@ A small World of Warcraft addon that loops battlegrounds for you: it queues the
 battleground you pick, leaves as soon as the battle has a winner, and queues again
 when you are back in the world.
 
-There are two versions, one per client:
+One addon folder works on both clients. BGLoop detects the client when it loads and
+keeps each client's own behaviour:
 
-| Folder        | Client                                   | `## Interface` |
-|---------------|------------------------------------------|----------------|
-| `BGLoop-1.12` | Vanilla 1.12.1                           | 11200          |
-| `BGLoop-1.14` | Classic Era 1.14.2, played through a proxy on a 1.12 server | 11402 |
+| Client                                                      | Loads                | `## Interface` |
+|-------------------------------------------------------------|----------------------|----------------|
+| Vanilla 1.12.1                                              | `BGLoop.toc`         | 11200          |
+| Classic Era 1.14.2, played through a proxy on a 1.12 server | `BGLoop_Vanilla.toc` | 11402          |
 
 **Server requirement:** queueing uses the server chat command `.join av`, `.join wsg`
 or `.join ab`, which opens the battlemaster window from anywhere. BGLoop only works on
@@ -48,12 +49,12 @@ a server that has this command.
 
 ## Install
 
-Copy the folder for your client into `Interface\AddOns\` and rename it to `BGLoop`:
+Copy the `BGLoop` folder into your client's AddOns folder:
 
-- 1.12.1: `BGLoop-1.12` -> `Interface\AddOns\BGLoop`
-- 1.14.2: `BGLoop-1.14` -> `_classic_era_\Interface\AddOns\BGLoop`
+- 1.12.1: `Interface\AddOns\BGLoop`
+- 1.14.2: `_classic_era_\Interface\AddOns\BGLoop`
 
-The folder must be named `BGLoop` (the `.toc` name).
+The folder must be named `BGLoop`. Both clients use the same files.
 
 ## Commands
 

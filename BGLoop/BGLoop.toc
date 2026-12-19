@@ -1,0 +1,7 @@
+## Interface: 11200
+## Title: BGLoop
+## Notes: Queue a chosen battleground, leave when it ends, requeue when back.
+## Version: 0.2.0
+## SavedVariables: BGLoopDB
+
+BGLoop.lua
